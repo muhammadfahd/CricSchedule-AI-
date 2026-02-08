@@ -1,0 +1,5 @@
+{
+  "name": "CricSchedule AI",
+  "description": "An intelligent cricket tournament management system that uses Gemini AI to generate conflict-free match schedules, managing teams, venues, and optimal rest periods for athletes.",
+  "requestFramePermissions": []
+}
